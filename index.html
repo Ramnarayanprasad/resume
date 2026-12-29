@@ -1,1315 +1,451 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Basic Meta Tags -->
-<title>Ram Narayan Prasad - .NET Fullstack Developer (React/Angular)</title>
-<meta name="description" content="Dot Net Fullstack Developer with 10 years of experience in ASP.NET Core, SQL, React, and Angular." />
-
-<!-- Open Graph Meta Tags (for Facebook, LinkedIn, etc.) -->
-<meta property="og:title" content="Ram Narayan Prasad - .NET Fullstack Developer (React/Angular)" />
-<meta property="og:description" content="Dot Net Fullstack Developer with 10 years of experience in ASP.NET Core, SQL, React, and Angular." />
-<meta property="og:image" content="https://ramnarayanprasad.github.io/resume/images/resume.png" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://ramnarayanprasad.github.io/resume/" />
-
-<!-- Twitter Card Meta Tags -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Ram Narayan Prasad - .NET Fullstack Developer (React/Angular)" />
-<meta name="twitter:description" content="Dot Net Fullstack Developer with 10 years of experience in ASP.NET Core, SQL, React, and Angular." />
-<meta name="twitter:image" content="https://ramnarayanprasad.github.io/resume/images/resume.png" />
-
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Font Awesome -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-  <style>
-/* 🌞 Default Light Theme */
-
-/* Body & Fonts */
-body {
-  background: #f8f9fa;
-  font-family: "Inter", sans-serif;
-  color: #212529;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ram Narayan Prasad | .NET Full-Stack Lead, Azure, React and GenAI</title>
+<meta name="description" content=".NET full-stack lead with 10+ years building enterprise platforms in ASP.NET Core, Azure, SQL Server, React and Angular. Open to remote roles. View projects or download CV.">
+<link rel="canonical" href="https://ramnarayanprasad.github.io/resume/">
+<meta name="theme-color" content="#0a0f1a">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ram Narayan Prasad | .NET Full-Stack Lead">
+<meta property="og:description" content="10+ years building enterprise platforms in .NET, Azure, React and SQL Server. Open to remote roles.">
+<meta property="og:url" content="https://ramnarayanprasad.github.io/resume/">
+<meta property="og:image" content="https://ramnarayanprasad.github.io/resume/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ram Narayan Prasad, .NET Full-Stack Lead">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+document.documentElement.classList.add("js");
+if (!location.hash) document.documentElement.classList.add("lazy");
+try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ram Narayan Prasad",
+  "jobTitle": "Lead Analyst, Digital Transformation",
+  "description": ".NET full-stack lead with 10+ years of experience in enterprise web applications.",
+  "url": "https://ramnarayanprasad.github.io/resume/",
+  "image": "https://ramnarayanprasad.github.io/resume/assets/img/ram-320.webp",
+  "email": "mailto:wish2sameer@gmail.com",
+  "worksFor": { "@type": "Organization", "name": "WNS", "parentOrganization": { "@type": "Organization", "name": "Capgemini" } },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Lovely Professional University" },
+    { "@type": "CollegeOrUniversity", "name": "Jai Prakash University" }
+  ],
+  "knowsAbout": ["ASP.NET Core", "C#", "Microsoft Azure", "SQL Server", "React", "Angular", "SignalR", "Generative AI"],
+  "sameAs": ["https://www.linkedin.com/in/ram-narayan-prasad-719331294/", "https://github.com/Ramnarayanprasad"]
 }
-
-/* Section Titles */
-.section-title {
-  text-align: left;
-  font-size: 14px;
-  font-weight: 700;
-  color: #0d6efd; /* Primary accent for light theme */
-  margin: 16px 0 8px 0;
-  padding-left: 8px;
-  border-left: 4px solid #0d6efd;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
-  background: rgba(0, 0, 0, 0.02);
-  border-radius: 4px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-}
-
-/* Profile Card */
-.profile-card {
-  border-radius: 1rem;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
-  background-color: #ffffff;
-  color: #212529;
-  height: 100%;
-}
-
-.profile-card img, .profile-thumbnail {
-  border-radius: 0.75rem;
-  width: 100%;
-  max-width: 250px;
-  height: 220px;
-  margin-bottom: 1rem;
-  object-fit: cover;
-  border: 3px solid #fff;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  display: block;
-  margin: 0 auto;
-}
-
-.profile-title {
-  font-weight: 700;
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-/* Info Blocks */
-.info-block {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.4rem;
-  border-radius: 0.4rem;
-  margin-bottom: 0.4rem;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-  transition: transform 0.2s, box-shadow 0.2s;
-  min-height: 40px;
-  width: 100%;
-  font-size: 10px;
-  background: rgba(13,110,253,0.05); /* subtle light accent */
-}
-
-.info-block:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
-}
-
-.info-block i {
-  font-size: 1.5rem;
-  flex-shrink: 0;
-}
-
-.info-text {
-  display: flex;
-  flex-direction: column;
-  text-align: left;
-}
-
-.info-label {
-  font-weight: 600;
-  font-size: 10px;
-  opacity: 0.85;
-}
-
-.info-value {
-  font-weight: 500;
-  font-size: 10px;
-  margin-top: 0.2rem;
-  word-break: break-word;
-  text-align: left;
-  padding-left: 5px;
-}
-
-/* Projects */
-.project-block {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.4rem;
-  border-radius: 0.4rem;
-  margin-bottom: 0.4rem;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-  transition: transform 0.2s, box-shadow 0.2s;
-  min-height: 40px;
-  width: 100%;
-  font-size: 10px;
-}
-
-/* Sublist Items */
-.sub-list li {
-  margin-bottom: 2px;
-  font-size: 10px;
-}
-
-.sub-list li i {
-  font-size: 10px;
-  color: #0d6efd; /* Primary blue icon */
-}
-
-/* Buttons */
-.btn-default {
-  background-color: #f8f9fa;
-  color: #212529;
-  border: 1px solid #ced4da;
-  border-radius: 0.375rem;
-  padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: background-color 0.2s, border-color 0.2s;
-}
-
-.btn-default:hover {
-  background-color: #e2e6ea;
-  border-color: #adb5bd;
-  color: #212529;
-}
-
-/* Theme Buttons */
-.theme-btns {
-  display: flex;
-  margin-bottom: 1rem;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.theme-btns button {
-  min-width: 90px;
-}
-
-/* Column Layout */
-.profile-col {
-  display: flex;
-  flex-direction: column;
-}
-
-/* Row alignment helper */
-.row.align-items-start {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-/* Responsive Print */
-@media print {
-  body, .container {
-    margin: 0 !important;
-    padding: 0 !important;
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-
-  .row {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    gap: 0 !important;
-    width: 100% !important;
-    page-break-inside: avoid !important;
-  }
-
-  .profile-col {
-    flex: 1 1 33.33% !important;
-    min-width: 0 !important;
-    page-break-inside: avoid !important;
-  }
-
-  .profile-card, .info-block {
-    margin: 0 !important;
-    padding: 0.2rem 0.5rem !important;
-    width: 100% !important;
-    box-shadow: none !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-    page-break-inside: avoid !important;
-  }
-
-  .info-label, .info-value {
-    font-size: 9pt !important;
-  }
-
-  .theme-btns, .btn {
-    display: none !important;
-  }
-}
-
-</style>
-<!-- Default Theme -->
-<link id="theme-link" rel="stylesheet" href="theme-warning.css">
+</script>
 </head>
 <body>
+<!-- Icons: Lucide (ISC licence) -->
+<svg class="sprite" aria-hidden="true">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9Z"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
 
-<div class="container py-1" >
-  <!-- Theme Toggle Buttons -->
-<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Theme Toggle Buttons -->
-  <div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="Theme toggle buttons">
-    <button class="btn btn-primary" onclick="switchTheme('primary')">
-      <i class="fa-solid fa-palette"></i> Primary
-    </button>
-    <button class="btn btn-secondary" onclick="switchTheme('secondary')">
-      <i class="fa-solid fa-palette"></i> Secondary
-    </button>
-    <button class="btn btn-success" onclick="switchTheme('success')">
-      <i class="fa-solid fa-palette"></i> Success
-    </button>
-    <button class="btn btn-info" onclick="switchTheme('info')">
-      <i class="fa-solid fa-palette"></i> Info
-    </button>
-    <button class="btn btn-danger" onclick="switchTheme('danger')">
-      <i class="fa-solid fa-palette"></i> Danger
-    </button>
-    <button class="btn btn-warning" onclick="switchTheme('warning')">
-      <i class="fa-solid fa-palette"></i> Warning
-    </button>
-    <button class="btn btn-dark" onclick="switchTheme('dark')">
-      <i class="fa-solid fa-palette"></i> Dark
-    </button>
-    <button class="btn btn-light border" onclick="switchTheme('light')">
-      <i class="fa-solid fa-palette"></i> Light
-    </button>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Ram Narayan Prasad</a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch to light theme"><svg class="icon sun" aria-hidden="true"><use href="#sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#moon"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg class="icon open-i" aria-hidden="true"><use href="#menu"/></svg><svg class="icon close" aria-hidden="true"><use href="#x"/></svg></button>
   </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
 
-  <!-- Action Buttons -->
-  <div class="btn-group btn-group-sm flex-nowrap" role="group" aria-label="Action buttons">
-    <button class="btn btn-outline-dark" onclick="window.print()">
-      <i class="fa-solid fa-print"></i> Print
-    </button>
-    <a class="btn btn-outline-info" href="download.html">
-      <i class="fa-solid fa-file-pdf"></i> Download
-    </a>
-    <a class="btn btn-outline-primary" href="https://wa.me/919803202698?text=I%20want%20to%20create%20my%20own%20resume%20at%20Rs%2099" target="_blank">
-      <i class="fa-brands fa-whatsapp"></i> Create @ ₹99
-    </a>
-    <a class="btn btn-outline-success" href="https://wa.me/919803202698?text=Hello,%20I%20am%20interested%20in%20your%20services" target="_blank">
-      <i class="fa-brands fa-whatsapp"></i> WhatsApp
-    </a>
-  </div>
+<main id="main" tabindex="-1">
 
-  <!-- Share Buttons -->
-  <div class="btn-group btn-group-sm" role="group" aria-label="Share buttons">
-    <a class="btn btn-outline-primary" href="https://www.facebook.com/sharer/sharer.php?u=https://ramnarayanprasad.github.io/resume/" target="_blank">
-      <i class="fa-brands fa-facebook"></i>
-    </a>
-    <a class="btn btn-outline-info" href="https://twitter.com/intent/tweet?url=https://ramnarayanprasad.github.io/resume/" target="_blank">
-      <i class="fa-brands fa-x-twitter"></i>
-    </a>
-    <a class="btn btn-outline-danger" href="mailto:?subject=Check%20out%20this%20resume&body=See%20this%20resume:%20https://ramnarayanprasad.github.io/resume/" target="_blank">
-      <i class="fa-solid fa-envelope"></i>
-    </a>
-    <a class="btn btn-outline-secondary" href="https://www.linkedin.com/shareArticle?mini=true&url=https://ramnarayanprasad.github.io/resume/" target="_blank">
-      <i class="fa-brands fa-linkedin"></i>
-    </a>
-  </div>
-
-</div>
-
-
-  <div class="row g-1 align-items-start align-items-stretch" id="container">
-
-
-
- <!-- Left Side -->
-<div class="col-md-3 profile-col">
-  <div class="profile-card kapil bg-warning text-dark p-3">
-    <img src="your-photo.png" alt="Ram Narayan Prasad" class="profile-thumbnail mb-3">
-
-<h3 class="profile-title text-center fw-bold"
-    style="
-      font-size:1.5rem;
-      letter-spacing:1.5px;
-      text-transform:uppercase;
-      color:var(--accent);
-      text-shadow:0 2px 4px rgba(0,0,0,0.25);
-      margin-bottom:-10px;
-    ">
- 
-  RAM NARAYAN PRASAD
-</h3>
-
-<h5 class="section-title text-center"
-    style="
-      font-weight:700;
-      font-size:1rem;
-      letter-spacing:0.8px;
-      text-transform:uppercase;
-      color:var(--text-primary);
-      border-bottom:3px solid var(--accent);
-      display:inline-block;
-      padding:6px 12px;
-      background:rgba(0,0,0,0.03);
-      border-radius:6px;
-      box-shadow:0 2px 6px rgba(0,0,0,0.1);
-      transition:all 0.3s ease;
-    "
-    onmouseover="this.style.background='var(--accent)';this.style.color='#fff';"
-    onmouseout="this.style.background='rgba(0,0,0,0.03)';this.style.color='var(--text-primary)';">
-  Dot Net Fullstack Developer
-</h5>
-
-
-
-    <!-- Personal Details -->
-    <h5 class="section-title mt-3 mb-2 text-uppercase">Personal Details</h5>
-    <div class="info-block">
-      <i class="fa-solid fa-user"></i>
-      <div class="info-text">
-        <div class="info-label">Full Name</div>
-        <div class="info-value">Ram Narayan Prasad</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-calendar"></i>
-      <div class="info-text">
-        <div class="info-label">Date of Birth</div>
-        <div class="info-value">01 Feb 1987</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-location-dot"></i>
-      <div class="info-text">
-        <div class="info-label">Birth Place</div>
-        <div class="info-value">Motihari, Bihar, India</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-ruler-vertical"></i>
-      <div class="info-text">
-        <div class="info-label">Height</div>
-        <div class="info-value">5'11"</div>
-      </div>
-    </div>
-
-    <!-- Professional Summary -->
-    <h5 class="section-title mt-3 mb-2 text-uppercase">Professional Summary</h5>
-    <div class="info-block">
-      <i class="fa-solid fa-briefcase"></i>
-      <div class="info-text">
-        <div class="info-label">Profession</div>
-        <div class="info-value">Software Developer / ERP Consultant</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-play"></i>
-      <div class="info-text">
-        <div class="info-label">Experience</div>
-        <div class="info-value">10+ Years in Software Development</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-trophy"></i>
-      <div class="info-text">
-        <div class="info-label">Achievements</div>
-        <div class="info-value">Built multiple Virtual Events, Finance Domain, School ERP & NopCommerce platforms</div>
-      </div>
-    </div>
-
-    <!-- Education & Skills -->
-    <h5 class="section-title mt-3 mb-2 text-uppercase">Education & Skills</h5>
-    <div class="info-block">
-      <i class="fa-solid fa-graduation-cap"></i>
-      <div class="info-text">
-        <div class="info-label">Education</div>
-        <div class="info-value">MCA (LPU), BCA (JPU)</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-code"></i>
-      <div class="info-text">
-        <div class="info-label">Tech Stack</div>
-        <div class="info-value">ASP.NET Core, MVC, Web API, Azure, SQL, React, Angular</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-certificate"></i>
-      <div class="info-text">
-        <div class="info-label">Certifications</div>
-        <div class="info-value">Microsoft Certified: Azure Developer Associate</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-heart"></i>
-      <div class="info-text">
-        <div class="info-label">Interests</div>
-        <div class="info-value">Open-source projects, Tech Blogging, Cricket</div>
-      </div>
-    </div>
-
-    <!-- Professional Availability -->
-    <h5 class="section-title mt-3 mb-2 text-uppercase">Professional Availability</h5>
-    <div class="info-block">
-      <i class="fa-solid fa-briefcase"></i>
-      <div class="info-text">
-        <div class="info-label">Availability</div>
-        <div class="info-value">Open to Work – Immediate Joining</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-location-arrow"></i>
-      <div class="info-text">
-        <div class="info-label">Work Preference</div>
-        <div class="info-value">Remote / Hybrid Preferred</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-building"></i>
-      <div class="info-text">
-        <div class="info-label">Relocation</div>
-        <div class="info-value">Willing to Relocate (India & Abroad)</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-clock"></i>
-      <div class="info-text">
-        <div class="info-label">Notice Period</div>
-        <div class="info-value">Immediate (0 Days)</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-globe"></i>
-      <div class="info-text">
-        <div class="info-label">Preferred Time Zone</div>
-        <div class="info-value">IST / Flexible with Overlap</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-user-check"></i>
-      <div class="info-text">
-        <div class="info-label">Employment Type</div>
-        <div class="info-value">Full-time / Contract / Freelance</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-laptop-code"></i>
-      <div class="info-text">
-        <div class="info-label">Remote Setup</div>
-        <div class="info-value">High-speed Internet, Dual Monitors, Secure Dev Environment</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-language"></i>
-      <div class="info-text">
-        <div class="info-label">Languages</div>
-        <div class="info-value">English, Hindi (Professional Proficiency)</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-user-tie"></i>
-      <div class="info-text">
-        <div class="info-label">Engagement Model</div>
-        <div class="info-value">Direct Client / Through Consulting Partner</div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-bullseye"></i>
-      <div class="info-text">
-        <div class="info-label">Career Goal</div>
-        <div class="info-value">Lead Full-Stack Developer / Architect Role</div>
-      </div>
-    </div>
-
-    <!-- Contact & Social -->
-    <h5 class="section-title mt-3 mb-2 text-uppercase">Contact & Social</h5>
-    <div class="info-block">
-      <i class="fa-solid fa-envelope"></i>
-      <div class="info-text">
-        <div class="info-label">Email</div>
-        <div class="info-value">
-          <a href="mailto:wish2sameer@gmail.com" class="text-dark text-decoration-none">wish2sameer@gmail.com</a>
-        </div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-phone"></i>
-      <div class="info-text">
-        <div class="info-label">Mobile</div>
-        <div class="info-value">
-          <a href="tel:+919803202698" class="text-dark text-decoration-none">+91 98032 02698</a>
-        </div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-brands fa-linkedin"></i>
-      <div class="info-text">
-        <div class="info-label">LinkedIn</div>
-        <div class="info-value">
-          <a href="https://www.linkedin.com/in/ram-narayan-prasad-719331294/" target="_blank" class="text-dark text-decoration-none">
-            https://www.linkedin.com/in/ram-narayan-prasad-719331294/
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-brands fa-github"></i>
-      <div class="info-text">
-        <div class="info-label">GitHub</div>
-        <div class="info-value">
-          <a href="https://ramnarayanprasad.github.io/resume/" target="_blank" class="text-dark text-decoration-none">
-            https://ramnarayanprasad.github.io/resume/
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-globe"></i>
-      <div class="info-text">
-        <div class="info-label">Website</div>
-        <div class="info-value">
-          <a href="https://ramnarayanprasad.github.io/resume/download.html" target="_blank" class="text-dark text-decoration-none">
-            https://ramnarayanprasad.github.io/resume/download.html
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="info-block">
-      <i class="fa-solid fa-dollar-sign"></i>
-      <div class="info-text">
-        <div class="info-label">Net Worth</div>
-        <div class="info-value">Confidential</div>
-      </div>
-    </div>
-
-        <img src="plane-photo.jpeg" alt="Ram Narayan Prasad" class=" mb-3" style="height: 80% !important;">
-  </div>
-</div>
-
- 
-<!-- Main Profile Card -->
-<div class="col-md-6 profile-col">
-  <div class="profile-card bg-warning text-dark p-4">
-
- 
-
-    <!-- Professional Summary -->
-    <div class="info-block flex-column align-items-start mb-2">
-      <div class="d-flex align-items-center gap-2 mb-0">
-        <i class="fa-solid fa-user-pen"></i>
-        <div class="info-label fs-5">Professional Summary</div>
-      </div>
-      <div class="info-value">
-      <p>
-    <span style="color:#0078d7; font-weight:600;">.NET Lead Developer</span> with 
-    <strong>10+ years of experience</strong> in designing and delivering 
-    enterprise-grade web applications across 
-    <span style="color:#0078d7;">ERP</span>, 
-    <span style="color:#0078d7;">E-commerce</span>, 
-    <span style="color:#0078d7;">Virtual Events</span>, 
-    <span style="color:#0078d7;">Healthcare</span>, and 
-    <span style="color:#0078d7;">Logistics</span> domains. 
-    Specialized in <strong style="color:#0078d7;">.NET Core</strong>, 
-    <strong style="color:#0078d7;">C#</strong>, 
-    <strong style="color:#0078d7;">ASP.NET MVC</strong>, 
-    <strong style="color:#0078d7;">Sql Server & SSIS</strong>, 
-    <strong style="color:#0078d7;">Entity Framework</strong>, and 
-    <strong style="color:#0078d7;">REST APIs</strong>. 
-    Skilled at building <strong>scalable</strong>, <strong>secure</strong>, and 
-    <strong>high-performance systems</strong> with clean architecture and modern coding standards.
-  </p>
-          <p>
-    Proven success in leading full development lifecycles, 
-    <strong style="color:#0078d7;">mentoring teams</strong>, and 
-    <strong style="color:#0078d7;">collaborating with stakeholders</strong> 
-    to deliver impactful digital solutions.
-  </p>
-      </div>
-    </div>
-
-    <!-- Experience -->
-    <!-- Experience -->
-<div class="info-block flex-column align-items-start mb-2">
-  <div class="d-flex align-items-center gap-2 mb-0">
-    <i class="fa-solid fa-briefcase"></i>
-    <div class="info-label fs-5">Experience</div>
-  </div>
-  <div class="info-value">
-
-    <!-- Job 1 -->
-    <div class="mb-3">
-      <div class="fw-bold text-dark">.NET IT Lead / Senior .NET Developer</div>
-      <div class="small text-muted">Kestone IMS | Mar 2020 – Sept 2025 | Delhi, India</div>
-      <div class="badge bg-dark text-white mt-1">Tech: ASP.NET Core, Razor Pages, Azure, SignalR</div>
-      <ul class="list-unstyled mt-2 sub-list">
-        <li><i class="fa-solid fa-check text-muted me-2"></i>Led development team to build enterprise web applications with .NET Core.</li>
-        <li><i class="fa-solid fa-check text-muted me-2"></i>Migrated legacy WebForms apps to modern .NET Core architecture.</li>
-        <li><i class="fa-solid fa-check text-muted me-2"></i>Implemented Azure AD authentication and role-based access control.</li>
-        <li><i class="fa-solid fa-check text-muted me-2"></i>Mentored junior developers & enforced CI/CD best practices.</li>
-      </ul>
-    </div>
-
-    <!-- Job 2 -->
-    <div class="mb-3">
-      <div class="fw-bold text-dark">Senior Software Engineer</div>
-      <div class="small text-muted">Tata Consultancy Services | May 2019 – Mar 2020 | Lucknow, India</div>
-      <div class="badge bg-dark text-white mt-1">Tech: Microservices, Azure Service Bus, DevOps</div>
-      <ul class="list-unstyled mt-2 sub-list">
-        <li><i class="fa-solid fa-check text-success me-2"></i>Developed scalable microservices and REST APIs for enterprise systems.</li>
-        <li><i class="fa-solid fa-check text-success me-2"></i>Integrated Azure Service Bus, Key Vault, and Microsoft Graph API.</li>
-        <li><i class="fa-solid fa-check text-success me-2"></i>Automated deployments & monitoring using Azure DevOps pipelines.</li>
-      </ul>
-    </div>
-
-    <!-- Job 3 -->
-    <div class="mb-3">
-      <div class="fw-bold text-dark">.NET Developer (Contract)</div>
-      <div class="small text-muted">JK Technosoft for TCS | Jun 2018 – Mar 2019 | Lucknow / Delhi</div>
-      <div class="badge bg-dark text-white mt-1">Tech: ASP.NET MVC, SignalR, SQL</div>
-      <ul class="list-unstyled mt-2 sub-list">
-        <li><i class="fa-solid fa-check text-success me-2"></i>Maintained B2B applications & resolved production issues quickly.</li>
-        <li><i class="fa-solid fa-check text-success me-2"></i>Added SignalR-based real-time notifications & secure authentication.</li>
-      </ul>
-    </div>
-
-    <!-- Job 4 -->
-    <div class="mb-3">
-      <div class="fw-bold text-dark">Senior .NET Developer</div>
-      <div class="small text-muted">Icon Software Technologies | Jun 2016 – Jun 2018 | Punjab, India</div>
-      <div class="badge bg-dark text-white mt-1">Tech: ASP.NET MVC, AngularJS, SQL</div>
-      <ul class="list-unstyled mt-2 sub-list">
-        <li><i class="fa-solid fa-check text-success me-2"></i>Developed 20+ portals for government clients with role-based security.</li>
-        <li><i class="fa-solid fa-check text-success me-2"></i>Optimized database queries improving performance by 30%.</li>
-      </ul>
-    </div>
-
-    <!-- Job 5 -->
+<section class="hero" id="top" aria-label="Introduction">
+  <div class="wrap">
     <div>
-      <div class="fw-bold text-dark">.NET Developer</div>
-      <div class="small text-muted">Xpress Web Solutionz | Mar 2015 – Nov 2015 | Punjab / India</div>
-      <div class="badge bg-dark text-white mt-1">Tech: ASP.NET, Sql Server & SSIS, jQuery</div>
-      <ul class="list-unstyled mt-2 sub-list">
-        <li><i class="fa-solid fa-check text-success me-2"></i>Delivered custom ERP and logistics modules for SMEs.</li>
-        <li><i class="fa-solid fa-check text-success me-2"></i>Handled full SDLC — requirement gathering to deployment.</li>
-      </ul>
-    </div>
-
-  </div>
-</div>
- 
-
-
- <!-- Education Section -->
-<div class="info-block d-flex flex-column align-items-start mb-3">
-  <div class="d-flex align-items-center gap-2 mb-3">
-    <i class="fa-solid fa-graduation-cap fs-4" style="color: var(--accent);"></i>
-    <div class="info-label fs-5 fw-bold">Education</div>
-  </div>
-
-  <!-- MCA -->
-  <div class="education-card border-start border-4 rounded-3 p-3 mb-3 w-100 shadow-sm" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <h5 class="mb-0 fw-bold text-dark">Master of Computer Applications (MCA)</h5>
-      <div class="d-flex gap-2 align-items-center">
-        <span class="badge" style="background-color: var(--accent);">2010 – 2013</span>
-        <span class="fw-bold text-dark">CGPA: 8.0 / 10</span>
+      <div class="who">
+        <img src="assets/img/ram-160.webp" srcset="assets/img/ram-160.webp 160w, assets/img/ram-320.webp 320w" sizes="104px" width="104" height="104" alt="Portrait of Ram Narayan Prasad" fetchpriority="high">
+        <!-- [NEEDS INPUT] notice period -->
+        <p><strong>Open to remote offers</strong>Lead Analyst at WNS, part of Capgemini</p>
+      </div>
+      <h1><span class="line"><span>Ram Narayan</span></span> <span class="line"><span>Prasad</span></span></h1>
+      <p class="role">.NET Full-Stack Lead, Azure and GenAI</p>
+      <p class="value">I lead and build enterprise web platforms, from government tax portals to live virtual events and AI assistants. 10+ years across .NET, SQL Server, React and Angular.</p>
+      <div class="cta">
+        <a class="btn primary" href="Ram-Narayan-Prasad-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download CV</a>
+        <a class="btn" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Contact me</a>
       </div>
     </div>
-    <div class="text-muted mb-2">
-      Lovely Professional University, India
-    </div>
-    <p class="mb-0 text-secondary">
-      Focused on software engineering, enterprise architecture, database management, and full-stack application development.
-    </p>
+    <figure class="graph">
+      <svg viewBox="0 0 560 480" role="img" aria-label="Architecture diagram: React, Angular and SignalR connect to a .NET API, which connects to Azure, SQL Server and AI models.">
+        <g class="move">
+          <path class="edge" data-link="react api" d="M90 108C90 190 140 236 212 236"/>
+          <path class="edge" data-link="react signalr" d="M142 84L222 72"/>
+          <path class="edge" data-link="signalr api" d="M280 96V204"/>
+          <path class="edge" data-link="api azure" d="M348 232C420 232 474 190 474 122"/>
+          <path class="edge" data-link="api sql" d="M348 248L410 264"/>
+          <path class="edge" data-link="api ai" d="M296 276C296 350 310 408 346 408"/>
+          <path class="edge" data-link="angular api" d="M104 378C104 300 150 256 212 252"/>
+          <g class="pulses"></g>
+          <g class="node" data-node="react"><rect x="38" y="60" width="104" height="48" rx="12"/><text x="90" y="85">React</text></g>
+          <g class="node" data-node="signalr"><rect x="222" y="48" width="116" height="48" rx="12"/><text x="280" y="73">SignalR</text></g>
+          <g class="node" data-node="azure"><rect x="418" y="74" width="112" height="48" rx="12"/><text x="474" y="99">Azure</text></g>
+          <g class="node core" data-node="api"><rect x="212" y="204" width="136" height="72" rx="16"/><text x="280" y="241">.NET API</text></g>
+          <g class="node" data-node="sql"><rect x="410" y="240" width="134" height="48" rx="12"/><text x="477" y="265">SQL Server</text></g>
+          <g class="node" data-node="angular"><rect x="42" y="378" width="124" height="48" rx="12"/><text x="104" y="403">Angular</text></g>
+          <g class="node" data-node="ai"><rect x="346" y="384" width="132" height="48" rx="12"/><text x="412" y="409">AI models</text></g>
+        </g>
+      </svg>
+      <button class="icon-btn" type="button" aria-label="Pause diagram animation"><svg class="icon pause" aria-hidden="true"><use href="#pause"/></svg><svg class="icon play" aria-hidden="true"><use href="#play"/></svg></button>
+    </figure>
   </div>
+</section>
 
-  <!-- BCA -->
-  <div class="education-card border-start border-4 rounded-3 p-3 mb-3 w-100 shadow-sm" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <h5 class="mb-0 fw-bold text-dark">Bachelor of Computer Applications (BCA)</h5>
-      <div class="d-flex gap-2 align-items-center">
-        <span class="badge" style="background-color: var(--accent);">2007 – 2010</span>
-        <span class="fw-bold text-dark">CGPA: 8.5 / 10</span>
+<section class="impact" aria-label="Impact in numbers">
+  <div class="wrap">
+    <dl>
+      <div><dt>years building enterprise software</dt><dd><span data-count="10">10</span>+</dd></div>
+      <div><dt>portals delivered for government clients</dt><dd><span data-count="20">20</span>+</dd></div>
+      <div><dt>records (30 million+) handled on a government scheme portal</dt><dd><span data-count="3">3</span>+ crore</dd></div>
+      <div><dt>better database performance through query tuning</dt><dd><span data-count="30">30</span>%</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="experience" aria-labelledby="h-exp">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="h-exp">Experience</h2>
+      <p>From hands-on .NET developer to leading teams, architecture and delivery.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-line" aria-hidden="true"></div>
+      <article class="job now" data-reveal>
+        <p class="when">Jan 2026 – Present</p>
+        <div>
+          <h3>Lead Analyst, Digital Transformation</h3>
+          <p class="org"><b>WNS, part of Capgemini</b></p>
+          <ul class="bullets">
+            <li>Built Enlyte Automation for insurance claims, using GenAI to read scanned PDFs and highlight the matching text by its page coordinates.</li>
+            <li>Built KYC and KYB checks for individuals and businesses, using OpenSanctions and LexisNexis data.</li>
+            <li>Built an AI agent that answers questions across 10,000+ documents with 95% answer accuracy.</li>
+            <li>Used PostgreSQL as the database across all three projects.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>Generative AI</li><li>AI agents</li><li>OpenSanctions</li><li>LexisNexis</li><li>PostgreSQL</li></ul>
+          <!-- [NEEDS INPUT] WNS: location, and the languages, models and cloud services used -->
+        </div>
+      </article>
+      <article class="job" data-reveal>
+        <p class="when">Mar 2020 – Sept 2025</p>
+        <div>
+          <h3>.NET IT Lead / Senior .NET Developer</h3>
+          <p class="org"><b>Kestone IMS</b>, Delhi, India</p>
+          <ul class="bullets">
+            <li>Led the development team building enterprise web applications in ASP.NET Core and Razor Pages.</li>
+            <li>Migrated legacy Web Forms applications to a modern .NET Core architecture.</li>
+            <li>Secured applications with Azure AD authentication and role-based access control.</li>
+            <li>Mentored junior developers and enforced CI/CD best practices across the team.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>ASP.NET Core</li><li>Razor Pages</li><li>Azure</li><li>SignalR</li></ul>
+        </div>
+      </article>
+      <article class="job" data-reveal>
+        <p class="when">May 2019 – Mar 2020</p>
+        <div>
+          <h3>Senior Software Engineer</h3>
+          <p class="org"><b>Tata Consultancy Services</b>, Lucknow, India</p>
+          <ul class="bullets">
+            <li>Developed scalable microservices and REST APIs for enterprise systems.</li>
+            <li>Integrated Azure Service Bus, Key Vault and Microsoft Graph API into those services.</li>
+            <li>Automated deployment and monitoring with Azure DevOps pipelines.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>Microservices</li><li>Azure Service Bus</li><li>Azure DevOps</li></ul>
+        </div>
+      </article>
+      <article class="job" data-reveal>
+        <p class="when">Jun 2018 – Mar 2019</p>
+        <div>
+          <h3>.NET Developer (Contract)</h3>
+          <p class="org"><b>JK Technosoft</b> for TCS, Lucknow / Delhi</p>
+          <ul class="bullets">
+            <li>Maintained B2B applications in ASP.NET MVC and resolved production issues quickly.</li>
+            <li>Added real-time notifications with SignalR, along with secure authentication.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>ASP.NET MVC</li><li>SignalR</li><li>SQL</li></ul>
+        </div>
+      </article>
+      <article class="job" data-reveal>
+        <p class="when">Jun 2016 – Jun 2018</p>
+        <div>
+          <h3>Senior .NET Developer</h3>
+          <p class="org"><b>Icon Software Technologies</b>, Punjab, India</p>
+          <ul class="bullets">
+            <li>Developed 20+ portals for government clients in ASP.NET MVC and AngularJS, with role-based security.</li>
+            <li>Tuned SQL queries, improving database performance by 30%.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>ASP.NET MVC</li><li>AngularJS</li><li>SQL</li></ul>
+        </div>
+      </article>
+      <article class="job" data-reveal>
+        <p class="when">Mar 2015 – Nov 2015</p>
+        <div>
+          <h3>.NET Developer</h3>
+          <p class="org"><b>Xpress Web Solutionz</b>, Punjab, India</p>
+          <ul class="bullets">
+            <li>Delivered custom ERP and logistics modules in ASP.NET for small and mid-sized businesses.</li>
+            <li>Handled the full development lifecycle, from requirement gathering to deployment.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>ASP.NET</li><li>SQL Server</li><li>jQuery</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section projects" id="projects" aria-labelledby="h-proj">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="h-proj">Featured projects</h2>
+      <p>Platforms I led or built end to end, and what they do for the people using them.</p>
+    </div>
+
+    <article class="case" data-reveal>
+      <div class="case-text">
+        <h3>Vosmos virtual events</h3>
+        <p class="when">2022 – 2025</p>
+        <dl>
+          <div><dt>Problem</dt><dd>Run virtual and hybrid events on one do-it-yourself platform, with attendees engaged throughout.</dd></div>
+          <div><dt>My role</dt><dd>Project lead and full-stack developer.</dd></div>
+          <div><dt>Result</dt><dd>A full event platform with live streaming, personalised agendas, gamification, analytics and AI-driven event management.</dd></div>
+        </dl>
+        <ul class="tags" aria-label="Technologies"><li>ASP.NET Core</li><li>Angular</li><li>SignalR</li><li>SQL Server</li><li>Azure</li><li>AI/ML modules</li></ul>
+        <a class="case-link" href="https://vosmos.events/" target="_blank" rel="noopener">Visit vosmos.events<span class="sr"> (opens in a new tab)</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
-    </div>
-    <div class="text-muted mb-2">
-      Rajendra College, Chapra — Jai Prakash University, Bihar
-    </div>
-    <p class="mb-0 text-secondary">
-      Completed Bachelor's degree focusing on programming fundamentals, software development, and database management.
-    </p>
-  </div>
-</div>
-
-
-
-<!-- Projects Section -->
-<div class="project-block flex-column align-items-start mb-2">
-  <div class="d-flex align-items-center gap-2 mb-0">
-    <i class="fa-solid fa-diagram-project"></i>
-    <div class="info-label fs-5">Projects & Professional Experience</div>
-  </div>
-
-  <!-- Virsa AI Bot -->
-  <div class="project-card border rounded-2xl p-3 mb-2 shadow-sm">
-    <h5 class="fw-bold mb-2"><i class="fa-solid fa-robot me-1"></i>Virsa AI Bot</h5>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> Full Stack Developer / AI Integration</div>
-      <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> Internal / R&D</div>
-    </div>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> ASP.NET Core, React, OpenAI GPT API, Sql Server & SSIS, SignalR</div>
-      <div class="col-md-6"><i class="fa-solid fa-calendar me-1"></i><strong>Duration:</strong> 2023–2025</div>
-    </div>
-    <div class="mb-1"><i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Designed and developed AI-powered conversational bot with multi-platform support, knowledge base integration, admin analytics, and interactive UI.</div>
-  </div>
-
-  <!-- Virtual Events - DIY -->
-  <div class="project-card border rounded-2xl p-3 mb-2 shadow-sm">
-    <h5 class="fw-bold mb-2"><i class="fa-solid fa-diagram-project me-1"></i>Virtual Events - DIY</h5>
-    <p class="mb-2">
-      <a href="https://vosmos.events/" target="_blank" class="text-primary text-decoration-none"><i class="fa-solid fa-globe me-1"></i>Website</a>
-    </p>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> Project Lead / Full Stack Developer</div>
-      <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> Vosmos</div>
-    </div>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> ASP.NET Core, Angular, SignalR, Sql Server & SSIS, Azure Cloud, AI/ML modules</div>
-      <div class="col-md-6"><i class="fa-solid fa-calendar me-1"></i><strong>Duration:</strong> 2022–2025</div>
-    </div>
-    <div class="mb-1"><i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Full-featured virtual event platform, AI-driven event management, attendee engagement, live streaming, hybrid support, personalized agendas, gamification, and analytics.</div>
-  </div>
-
-  <!-- APEX – Kestone IMS -->
-  <div class="project-card border rounded-2xl p-3 mb-2 shadow-sm">
-    <h5 class="fw-bold mb-2"><i class="fa-solid fa-diagram-project me-1"></i>APEX – Kestone IMS Internal Project Management</h5>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> .NET Lead / Senior Developer</div>
-      <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> Kestone IMS</div>
-    </div>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> VB.NET, Sql Server & SSIS, AJAX, AWS (Bucket & Messaging)</div>
-      <div class="col-md-6"><i class="fa-solid fa-calendar me-1"></i><strong>Duration:</strong> 2022–23</div>
-    </div>
-    <div class="mb-1"><i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Developed in-house project management portal for leads, briefs, job cards, pre-P&L, approvals, task management, and automated profit/loss calculations with PM & KAM workflows.</div>
-  </div>
-
-  <!-- Kickass Bookkeeping -->
-  <div class="project-card border rounded-2xl p-3 mb-2 shadow-sm">
-    <h5 class="fw-bold mb-2"><i class="fa-solid fa-diagram-project me-1"></i>Kickass Bookkeeping</h5>
-    <p class="mb-2">
-      <a href="http://kickassweb.harishparas.com/" target="_blank" class="text-primary text-decoration-none me-2"><i class="fa-solid fa-globe me-1"></i>Web</a> |
-      <a href="http://kickass.harishparas.com/swagger/index.html" target="_blank" class="text-primary text-decoration-none ms-2"><i class="fa-solid fa-code me-1"></i>API</a>
-    </p>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> Sr. Software Engineer – .Net Lead</div>
-      <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> Kickass</div>
-    </div>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> .NET Core 5.0.1, Sql Server & SSIS, SignalR, Stripe, AWS</div>
-      <div class="col-md-6"><i class="fa-solid fa-calendar me-1"></i><strong>Duration:</strong> 2020–21</div>
-    </div>
-    <div class="mb-1"><i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Designed architecture, developed Web & Mobile API, chat integration, and payment gateway implementation.</div>
-  </div>
-
-  <!-- NetApp NVD Portal -->
-  <div class="project-card border rounded-2xl p-3 mb-2 shadow-sm w-100">
-    <h5 class="fw-bold mb-2"><i class="fa-solid fa-diagram-project me-1"></i>NetApp NVD Portal</h5>
-    <p class="mb-2">
-      <a href="https://nvd-admin.azurewebsites.net" target="_blank" class="text-primary text-decoration-none me-2"><i class="fa-solid fa-globe me-1"></i>Admin</a> |
-      <a href="https://nvd-user.azurewebsites.net" target="_blank" class="text-primary text-decoration-none ms-2"><i class="fa-solid fa-globe me-1"></i>User</a>
-    </p>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> IT Analyst – .Net Lead</div>
-      <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> NetApp</div>
-    </div>
-    <div class="row mb-1">
-      <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> MVC5, Azure ADAL, DevOps</div>
-      <div class="col-md-6"><i class="fa-solid fa-calendar me-1"></i><strong>Duration:</strong> 2019–20</div>
-    </div>
-    <div class="mb-1"><i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Architecture, coding, Azure ADAL integration, DevOps, and deployment management.</div>
-  </div>
-
- <!-- Property & Sewerage Tax Portal -->
-<div class="project-card border rounded-2xl p-3 mb-2 shadow-sm w-100">
-  <h5 class="fw-bold mb-2"><i class="fa-solid fa-diagram-project me-1"></i>Property & Sewerage Tax Portal</h5>
-
-  <p class="mb-2">
-    <span class="text-muted"><i class="fa-solid fa-globe me-1"></i>22 Municipal Corporations, Punjab</span>
-  </p>
-
-  <div class="row mb-1">
-    <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> Senior .NET Developer / Fullstack</div>
-    <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> Punjab Municipal Corporations</div>
-  </div>
-
-  <div class="row mb-1">
-    <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> ASP.NET MVC, AJAX, Sql Server & SSIS, PostgreSQL, Razor Pages</div>
-2016-2018  </div>
-
-  <div class="mb-1">
-    <i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Users can register, calculate property tax based on acquired area, pay online, and print receipts. Involved in end-to-end architecture, development, database design, AJAX integration, and Razor Pages implementation.
-  </div>
-</div>
-
-<!-- Mahatma Gandhi Sarvat Vikas Yojana -->
-<div class="project-card border rounded-2xl p-3 mb-2 shadow-sm w-100">
-  <h5 class="fw-bold mb-2"><i class="fa-solid fa-diagram-project me-1"></i>Mahatma Gandhi Sarvat Vikas Yojana</h5>
-
-  <p class="mb-2">
-    <span class="text-muted"><i class="fa-solid fa-globe me-1"></i>Government Scheme Portal</span>
-  </p>
-
-  <div class="row mb-1">
-    <div class="col-md-6"><i class="fa-solid fa-user-tie me-1"></i><strong>Role:</strong> Senior .NET Developer / Fullstack</div>
-    <div class="col-md-6"><i class="fa-solid fa-building me-1"></i><strong>Client:</strong> Government of India</div>
-  </div>
-
-  <div class="row mb-1">
-    <div class="col-md-6"><i class="fa-solid fa-screwdriver-wrench me-1"></i><strong>Tools:</strong> ASP.NET MVC, AJAX, Sql Server & SSIS, PostgreSQL, Razor Pages</div>
-    <div class="col-md-6"><i class="fa-solid fa-calendar me-1"></i><strong>Duration:</strong> 2017</div>
-  </div>
-
-  <div class="mb-1">
-    <i class="fa-solid fa-tasks me-1"></i><strong>Responsibilities:</strong> Managed registration for citizens to avail scheme benefits. Handled 3+ crore records, reporting, and analytics. End-to-end development including database design, user registration, and reporting dashboards.
-  </div>
-</div>
-
-
-</div>
-
-
-
-    <!-- Certifications & Awards -->
-    <div class="info-block flex-column align-items-start">
-      <div class="d-flex align-items-center gap-2 mb-2">
-        <i class="fa-solid fa-award"></i>
-        <div class="info-label fs-5">Certifications & Awards</div>
+      <div class="diagram">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Diagram: a live stage broadcasts to rings of attendees, with agenda, games and analytics around it.">
+          <path class="d-line" d="M70 210a130 130 0 0 1 260 0M30 210a170 170 0 0 1 340 0"/>
+          <path class="d-hot" d="M110 210a90 90 0 0 1 180 0"/>
+          <g class="d-soft"><circle cx="30" cy="210" r="6"/><circle cx="53" cy="125" r="6"/><circle cx="115" cy="63" r="6"/><circle cx="285" cy="63" r="6"/><circle cx="347" cy="125" r="6"/><circle cx="370" cy="210" r="6"/><circle cx="87" cy="145" r="6"/><circle cx="313" cy="145" r="6"/><circle cx="200" cy="80" r="6"/></g>
+          <g class="d-dot"><circle cx="200" cy="40" r="7"/><circle cx="135" cy="97" r="7"/><circle cx="265" cy="97" r="7"/><circle cx="136" cy="146" r="7"/><circle cx="264" cy="146" r="7"/></g>
+          <rect class="d-core" x="140" y="172" width="120" height="58" rx="12"/><text class="on" x="200" y="202">Live stage</text>
+          <rect class="d-box" x="14" y="250" width="108" height="38" rx="9"/><text x="68" y="270">Agenda</text>
+          <rect class="d-box" x="146" y="250" width="108" height="38" rx="9"/><text x="200" y="270">Games</text>
+          <rect class="d-box" x="278" y="250" width="108" height="38" rx="9"/><text x="332" y="270">Analytics</text>
+        </svg>
       </div>
-      <div class="info-value">
-        <ul class="mb-0 ps-3">
-          <li>Microsoft Certified: Azure Developer Associate</li>
-          <li>Top Contributor — Open Source Education Projects (2022)</li>
+    </article>
+
+    <article class="case" data-reveal>
+      <div class="case-text">
+        <h3>Virsa AI Bot</h3>
+        <p class="when">2023 – 2025, internal R&amp;D</p>
+        <dl>
+          <div><dt>Problem</dt><dd>Answer questions in natural language from a knowledge base, on more than one platform.</dd></div>
+          <div><dt>My role</dt><dd>Full-stack developer, responsible for AI integration.</dd></div>
+          <div><dt>Result</dt><dd>A conversational bot with multi-platform support, knowledge base integration, admin analytics and an interactive interface.</dd></div>
+        </dl>
+        <ul class="tags" aria-label="Technologies"><li>ASP.NET Core</li><li>React</li><li>OpenAI GPT API</li><li>SignalR</li><li>SQL Server</li></ul>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Diagram: a user question goes to the bot, which uses a knowledge base and a GPT model, then replies. Admin analytics records activity.">
+          <path class="d-box" d="M34 30h146a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H62l-20 18v-18h-8a14 14 0 0 1-14-14V44a14 14 0 0 1 14-14Z"/><text x="107" y="59">Question</text>
+          <path class="d-hot" d="M194 58h16a30 30 0 0 1 30 30v32"/>
+          <rect class="d-core" x="180" y="120" width="120" height="58" rx="12"/><text class="on" x="240" y="150">Virsa bot</text>
+          <path class="d-line" d="M208 178v24a16 16 0 0 1-16 16H88v14M240 178v54M272 178v24a16 16 0 0 0 16 16h40v14"/>
+          <rect class="d-box" x="18" y="232" width="130" height="42" rx="9"/><text x="83" y="254">Knowledge</text>
+          <rect class="d-box" x="192" y="232" width="84" height="42" rx="9"/><text x="234" y="254">GPT</text>
+          <rect class="d-box" x="288" y="232" width="100" height="42" rx="9"/><text x="338" y="254">Analytics</text>
+          <path class="d-hot" d="M180 149h-52"/><path class="d-box" d="M46 126h68a12 12 0 0 1 12 12v22a12 12 0 0 1-12 12H46a12 12 0 0 1-12-12v-22a12 12 0 0 1 12-12Z"/><text x="80" y="150">Reply</text>
+          <circle class="d-dot" cx="240" cy="120" r="5"/><circle class="d-dot" cx="127" cy="149" r="5"/>
+        </svg>
+      </div>
+    </article>
+
+    <article class="case" data-reveal>
+      <div class="case-text">
+        <h3>Punjab property and sewerage tax portals</h3>
+        <p class="when">2016 – 2018</p>
+        <dl>
+          <div><dt>Problem</dt><dd>Let citizens work out and pay property tax online, across many municipal corporations.</dd></div>
+          <div><dt>My role</dt><dd>Senior full-stack .NET developer: architecture, database design and development.</dd></div>
+          <div><dt>Result</dt><dd>Portals for 22 municipal corporations where citizens register, calculate tax by area, pay online and print receipts.</dd></div>
+        </dl>
+        <ul class="tags" aria-label="Technologies"><li>ASP.NET MVC</li><li>Razor</li><li>AJAX</li><li>SQL Server</li><li>PostgreSQL</li></ul>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Diagram: 22 municipal corporations feed one flow in which citizens calculate, pay and print a receipt.">
+          <g class="d-soft"><rect x="35" y="30" width="22" height="22" rx="5"/><rect x="66" y="30" width="22" height="22" rx="5"/><rect x="97" y="30" width="22" height="22" rx="5"/><rect x="128" y="30" width="22" height="22" rx="5"/><rect x="159" y="30" width="22" height="22" rx="5"/><rect x="190" y="30" width="22" height="22" rx="5"/><rect x="221" y="30" width="22" height="22" rx="5"/><rect x="252" y="30" width="22" height="22" rx="5"/><rect x="283" y="30" width="22" height="22" rx="5"/><rect x="314" y="30" width="22" height="22" rx="5"/><rect x="345" y="30" width="22" height="22" rx="5"/><rect x="35" y="61" width="22" height="22" rx="5"/><rect x="66" y="61" width="22" height="22" rx="5"/><rect x="97" y="61" width="22" height="22" rx="5"/><rect x="128" y="61" width="22" height="22" rx="5"/><rect x="190" y="61" width="22" height="22" rx="5"/><rect x="221" y="61" width="22" height="22" rx="5"/><rect x="252" y="61" width="22" height="22" rx="5"/><rect x="283" y="61" width="22" height="22" rx="5"/><rect x="314" y="61" width="22" height="22" rx="5"/><rect x="345" y="61" width="22" height="22" rx="5"/></g>
+          <rect x="159" y="61" width="22" height="22" rx="5" fill="var(--pulse)"/>
+          <text x="201" y="108">22 municipal corporations</text>
+          <path class="d-hot" d="M200 122v24"/>
+          <rect class="d-core" x="118" y="146" width="164" height="46" rx="11"/><text class="on" x="200" y="170">Citizen portal</text>
+          <path class="d-line" d="M200 192v18M66 236v-14a12 12 0 0 1 12-12h244a12 12 0 0 1 12 12v14M200 210v26"/>
+          <rect class="d-box" x="12" y="236" width="112" height="42" rx="9"/><text x="68" y="258">Calculate</text>
+          <rect class="d-box" x="144" y="236" width="112" height="42" rx="9"/><text x="200" y="258">Pay</text>
+          <rect class="d-box" x="276" y="236" width="112" height="42" rx="9"/><text x="332" y="258">Receipt</text>
+          <path class="d-hot" d="M124 257h20M256 257h20"/>
+        </svg>
+      </div>
+    </article>
+
+    <article class="case" data-reveal>
+      <div class="case-text">
+        <h3>Kickass Bookkeeping</h3>
+        <p class="when">2020 – 2021</p>
+        <dl>
+          <div><dt>Problem</dt><dd>Serve bookkeeping clients on web and mobile, with built-in chat and payments.</dd></div>
+          <div><dt>My role</dt><dd>Senior software engineer and .NET lead. I designed the architecture.</dd></div>
+          <div><dt>Result</dt><dd>One API layer for web and mobile, with chat integration and a Stripe payment gateway.</dd></div>
+        </dl>
+        <ul class="tags" aria-label="Technologies"><li>.NET 5</li><li>SQL Server</li><li>SignalR</li><li>Stripe</li><li>AWS</li></ul>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Diagram: web and mobile clients use one .NET API, which connects to chat, Stripe and AWS.">
+          <rect class="d-box" x="16" y="58" width="112" height="72" rx="9"/><path class="d-line" d="M16 78h112"/><circle class="d-soft" cx="28" cy="68" r="3"/><circle class="d-soft" cx="38" cy="68" r="3"/><text x="72" y="105">Web</text>
+          <rect class="d-box" x="32" y="166" width="80" height="104" rx="13"/><path class="d-line" d="M62 258h20"/><text x="72" y="214">Mobile</text>
+          <path class="d-hot" d="M128 94h16a16 16 0 0 1 16 16v24M112 214h32a16 16 0 0 0 16-16v-6"/>
+          <rect class="d-core" x="140" y="134" width="100" height="58" rx="12"/><text class="on" x="190" y="164">.NET API</text>
+          <path class="d-line" d="M240 163h42M240 163h10a12 12 0 0 0 12-12V83a12 12 0 0 1 12-12h8M250 163a12 12 0 0 1 12 12v68a12 12 0 0 0 12 12h8"/>
+          <rect class="d-box" x="282" y="49" width="104" height="44" rx="9"/><text x="334" y="72">Chat</text>
+          <rect class="d-box" x="282" y="141" width="104" height="44" rx="9"/><text x="334" y="164">Stripe</text>
+          <rect class="d-box" x="282" y="233" width="104" height="44" rx="9"/><text x="334" y="256">AWS</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="case" data-reveal>
+      <div class="case-text">
+        <h3>SmartSchoolAI</h3>
+        <p class="when">My own product</p>
+        <!-- [NEEDS INPUT] SmartSchoolAI: dates, status, stack, main features, result, public link -->
+        <dl>
+          <div><dt>Problem</dt><dd>Give schools one system for day-to-day management, without each running its own software.</dd></div>
+          <div><dt>My role</dt><dd>Creator and developer.</dd></div>
+          <div><dt>Result</dt><dd>A multi-tenant school management SaaS: one shared platform designed for many schools.</dd></div>
+        </dl>
+        <ul class="tags" aria-label="Product type"><li>SaaS</li><li>Multi-tenant</li></ul>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Diagram: three schools connect to one shared SmartSchoolAI platform.">
+          <g class="d-box"><path d="M22 74 72 40l50 34v52H22Z"/><path d="M150 74l50-34 50 34v52H150Z"/><path d="M278 74l50-34 50 34v52H278Z"/></g>
+          <text x="72" y="98">School A</text><text x="200" y="98">School B</text><text x="328" y="98">School C</text>
+          <path class="d-hot" d="M72 126v66M200 126v66M328 126v66"/>
+          <g class="d-dot"><circle cx="72" cy="192" r="5"/><circle cx="200" cy="192" r="5"/><circle cx="328" cy="192" r="5"/></g>
+          <rect class="d-core" x="22" y="192" width="356" height="66" rx="13"/><text class="on" x="200" y="226">SmartSchoolAI platform</text>
+        </svg>
+      </div>
+    </article>
+
+    <div class="earlier" data-reveal>
+      <h3>More projects</h3>
+      <details><summary>Mahatma Gandhi Sarvat Vikas Yojana<span class="when">2017</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>Government scheme portal where citizens register for benefits. Built end to end as senior full-stack .NET developer: database design, registration, reporting and analytics over 3+ crore (30 million+) records.</p><ul class="tags"><li>ASP.NET MVC</li><li>Razor</li><li>AJAX</li><li>SQL Server</li><li>PostgreSQL</li></ul></div></details>
+      <details><summary>APEX, Kestone IMS project management<span class="when">2022 – 2023</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>In-house portal for leads, briefs, job cards, pre-P&amp;L, approvals and tasks, with automated profit and loss calculation. Built as .NET lead and senior developer.</p><ul class="tags"><li>VB.NET</li><li>SQL Server</li><li>AJAX</li><li>AWS</li></ul></div></details>
+      <details><summary>NetApp NVD Portal<span class="when">2019 – 2020</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>Admin and user portals for NetApp. As IT analyst and .NET lead, handled architecture, coding, Azure AD sign-in (ADAL), DevOps and deployment.</p><ul class="tags"><li>ASP.NET MVC 5</li><li>Azure AD</li><li>DevOps</li></ul></div></details>
+      <details><summary>Platstor<span class="when">2018 – 2019</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>Automated 50+ test cases for NetApp ONTAP storage as Perl automation engineer.</p><ul class="tags"><li>Perl</li><li>ONTAP</li></ul></div></details>
+      <details><summary>SnapCenter<span class="when">2018</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>Worked on the SQL Server backup plugin, its Web API and Bootstrap interface, as senior .NET engineer.</p><ul class="tags"><li>ASP.NET MVC 5</li><li>Web API 2</li><li>jQuery</li></ul></div></details>
+      <details><summary>Biodata24<span class="when">2018</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>Portal for managing public biodata, as senior .NET developer.</p><ul class="tags"><li>ASP.NET MVC 5</li><li>jQuery</li><li>SQL Server 2014</li></ul></div></details>
+      <details><summary>MC Jalandhar and Ludhiana<span class="when">2017 – 2018</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><p>Citizen tax portals for two municipal corporations, as senior .NET developer.</p><ul class="tags"><li>ASP.NET</li><li>jQuery</li><li>SQL Server</li></ul></div></details>
+      <details><summary>2013 to 2016: e-commerce, booking and product portals<span class="when">8 projects</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div>
+        <ul class="bullets">
+          <li><b>Mypo.co.in</b> (2016): B2B and B2C e-commerce portal. ASP.NET MVC 4, SQL Server 2012.</li>
+          <li><b>Motobike API</b> (2015–16): bike delivery portal. ASP.NET MVC 5, AngularJS.</li>
+          <li><b>BookingFor</b> (2015–16): multi-event booking portal. ASP.NET MVC 5, AngularJS.</li>
+          <li><b>Framesi India</b> (2015–16): medicine information portal. ASP.NET MVC 5, jQuery.</li>
+          <li><b>Fylfot</b> (2015–16): English test portal. ASP.NET, jQuery.</li>
+          <li><b>Sentech America</b> (2015): product portal. ASP.NET MVC 4, jQuery.</li>
+          <!-- [NEEDS INPUT] LoMagnet date is earlier than the first listed job (Mar 2015) -->
+          <li><b>LoMagnet and RateAlert</b> (2013–14): real-time loan alerts. ASP.NET, AngularJS.</li>
+          <li><b>Time Clock and Shop Solution</b>: two Windows applications.</li>
+        </ul></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills" aria-labelledby="h-skills">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="h-skills">Skills</h2>
+      <p>Deepest in .NET and SQL Server. Most recent work: an AI agent built with Ollama.</p>
+      <!-- [NEEDS INPUT] Ollama agent: name, what it does, model used, public link -->
+    </div>
+    <div class="skill-row" data-reveal><h3>Backend</h3><ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>ASP.NET MVC</li><li>Web API</li><li>Razor Pages</li><li>SignalR</li><li>Microservices</li><li>Entity Framework</li><li>Dapper</li><li>ADO.NET</li><li>LINQ</li><li>VB.NET</li><li>Node.js</li></ul></div>
+    <div class="skill-row" data-reveal><h3>Frontend and mobile</h3><ul class="tags"><li>React</li><li>Angular</li><li>Mobile apps</li><li>AngularJS</li><li>jQuery</li><li>AJAX</li><li>CSS</li><li>Bootstrap</li><li>Photoshop</li></ul></div>
+    <div class="skill-row" data-reveal><h3>Cloud and DevOps</h3><ul class="tags"><li>Azure</li><li>Azure AD</li><li>Service Bus</li><li>Key Vault</li><li>Microsoft Graph API</li><li>Azure DevOps</li><li>CI/CD</li><li>AWS</li></ul></div>
+    <div class="skill-row" data-reveal><h3>Data</h3><ul class="tags"><li>SQL Server</li><li>SSIS</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Web scraping</li></ul></div>
+    <div class="skill-row" data-reveal><h3>AI</h3><ul class="tags"><li>Generative AI</li><li>AI agents</li><li>Ollama</li><li>OpenAI GPT API</li></ul></div>
+  </div>
+</section>
+
+<section class="section education" id="education" aria-labelledby="h-edu">
+  <div class="wrap">
+    <div class="section-head" data-reveal><h2 id="h-edu">Education and certifications</h2></div>
+    <div class="edu">
+      <div data-reveal>
+        <h3>Education</h3>
+        <!-- [NEEDS INPUT] CGPA for both degrees: old index.html and download.html disagree -->
+        <ul>
+          <li><strong>Master of Computer Applications (MCA)</strong><span>Lovely Professional University, 2010&nbsp;–&nbsp;2013</span></li>
+          <li><strong>Bachelor of Computer Applications (BCA)</strong><span>Rajendra College, Chapra, Jai Prakash University, 2007&nbsp;–&nbsp;2010</span></li>
+        </ul>
+      </div>
+      <div data-reveal>
+        <h3>Certifications and award</h3>
+        <ul>
+          <li><strong>Azure Developer Associate</strong><span>Microsoft Certified</span></li>
+          <!-- [NEEDS INPUT] Udemy certificate: completion date and certificate link -->
+          <li><strong>AI Agent Engineering: Build Production-Ready AI Agents</strong><span>Topics: RAG, MCP, memory, LangGraph, CrewAI and LangChain. Udemy, 37.5-hour course</span></li>
+          <li><strong>Top Contributor</strong><span>Open Source Education Projects, 2022</span></li>
         </ul>
       </div>
     </div>
-
   </div>
-</div>
+</section>
 
-
-  <!-- Right Side -->
-<div class="col-md-3 profile-col">
-  <div class="profile-card bg-warning text-dark">
-    <div class="d-flex align-items-left gap-2 mb-0">
-    <i class="fa-solid fa-diagram-project"></i>
-    <div class="info-label fs-5">Skills</div>
+<section class="section contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="h-contact">Hiring for a remote .NET lead?</h2>
+      <p>Send me the role and the stack. Email is the quickest way to reach me.</p>
+      <p class="facts">Based in India. Works in IST with flexible overlap. Speaks English and Hindi.</p>
+      <div class="cta"><a class="btn primary" href="Ram-Narayan-Prasad-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download CV</a></div>
+    </div>
+    <ul class="links" data-reveal>
+      <li><a href="mailto:wish2sameer@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span>Email<small>wish2sameer@gmail.com</small></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></li>
+      <li><a href="tel:+919803202698"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span>Mobile<small>+91 98032 02698</small></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/ram-narayan-prasad-719331294/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg><span>LinkedIn<small>ram-narayan-prasad-719331294</small></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></li>
+      <li><a href="https://github.com/Ramnarayanprasad" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span>GitHub<small>Ramnarayanprasad</small></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></li>
+      <li><a href="https://wa.me/919803202698" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span>WhatsApp<small>Start a chat</small></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></li>
+    </ul>
   </div>
-   
+</section>
+</main>
 
-    <!-- Technology -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">Technology</div>
-      <div class="w-100">
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>ASP.NET</span><span>90%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 90%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>ASP.NET Core</span><span>85%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 85%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>ASP.NET Core MVC</span><span>80%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 80%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>C#</span><span>90%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 90%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>VB#</span><span>70%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 70%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ORM Tools -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">ORM Tools</div>
-      <div class="w-100">
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Entity Framework</span><span>85%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 85%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Dapper</span><span>80%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 80%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>ADO.Net</span><span>85%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 85%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Linq</span><span>80%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 80%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Cloud -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">Cloud</div>
-      <div class="w-100">
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>AWS</span><span>75%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 75%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Azure</span><span>70%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 70%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Scripting -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">Scripting</div>
-      <div class="w-100">
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>jQuery</span><span>85%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 85%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Ajax</span><span>80%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 80%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Node.js</span><span>70%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 70%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Angular</span><span>75%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 75%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>React</span><span>70%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 70%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Database -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">Database</div>
-      <div class="w-100">
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Sql Server & SSIS</span><span>85%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 85%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>MySQL</span><span>80%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 80%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>MongoDB</span><span>75%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 75%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Designing -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">Designing</div>
-      <div class="w-100">
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>CSS</span><span>90%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 90%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Bootstrap</span><span>85%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 85%;"></div>
-          </div>
-        </div>
-        <div class="mb-2">
-          <div class="d-flex justify-content-between">
-            <span>Photoshop</span><span>70%</span>
-          </div>
-          <div class="progress">
-            <div class="progress-bar bg-dark" role="progressbar" style="width: 70%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Others -->
-    <div class="info-block flex-column align-items-start">
-      <div class="info-label mb-2">Others</div>
-      <div class="info-value">
-        Communication, Leadership, Time Management
-      </div>
-    </div>
-     <!-- Grouped Other Projects -->
-<div class="project-card border rounded-2xl p-3 mb-3 shadow-sm w-100" style="font-size: 10px !important;">
-  <h5 class="fw-bold mb-1">
-    <i class="fa-solid fa-diagram-project me-2"></i>Other Projects (Summary)
-  </h5>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Platstor</strong>
-      <span class="badge bg-secondary">2018–19</span>
-    </div>
-    <div class="text-muted mb-1">Perl Automation Engineer, automated 50+ test cases for NetApp ONTAP.</div>
-    <div class="text-secondary">Tools: Perl, Storage, Ontap</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>SnapCenter</strong>
-      <span class="badge bg-secondary">2018</span>
-    </div>
-    <div class="text-muted mb-1">Sr. .NET Engineer, Web API 2, Bootstrap UI, Sql Server & SSIS backup plugin.</div>
-    <div class="text-secondary">Tools: MVC5, Web API 2, jQuery</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Biodata24</strong>
-      <span class="badge bg-secondary">2018</span>
-    </div>
-    <div class="text-muted mb-1">Sr. .NET Developer, portal for public biodata management.</div>
-    <div class="text-secondary">Tools: MVC5, jQuery, Sql Server & SSIS 2014, Ajax</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>MC Jalandhar & Ludhiana</strong>
-      <span class="badge bg-secondary">2017–18</span>
-    </div>
-    <div class="text-muted mb-1">Sr. .NET Developer, citizen tax portals.</div>
-    <div class="text-secondary">Tools: ASP.NET, jQuery, Sql Server & SSIS 12</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Mypo.co.in</strong>
-      <span class="badge bg-secondary">2016</span>
-    </div>
-    <div class="text-muted mb-1">.NET Developer, B2B/B2C e-commerce portal.</div>
-    <div class="text-secondary">Tools: MVC4, jQuery, Sql Server & SSIS 2012</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Motobike API</strong>
-      <span class="badge bg-secondary">2015–16</span>
-    </div>
-    <div class="text-muted mb-1">.NET Developer, bike delivery portal.</div>
-    <div class="text-secondary">Tools: MVC5, jQuery/AngularJS, Sql Server & SSIS 2012</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>BookingFor</strong>
-      <span class="badge bg-secondary">2015–16</span>
-    </div>
-    <div class="text-muted mb-1">.NET Developer, multi-event booking portal.</div>
-    <div class="text-secondary">Tools: MVC5, AngularJS, Sql Server & SSIS 2012</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Framesi India</strong>
-      <span class="badge bg-secondary">2015–16</span>
-    </div>
-    <div class="text-muted mb-1">.NET Developer, medicine info portal.</div>
-    <div class="text-secondary">Tools: MVC5, jQuery, Sql Server & SSIS 2012</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Fylfot IELET</strong>
-      <span class="badge bg-secondary">2015–16</span>
-    </div>
-    <div class="text-muted mb-1">.NET Developer, English test portal.</div>
-    <div class="text-secondary">Tools: ASP.NET, jQuery, Sql Server & SSIS 12</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>Sentech America</strong>
-      <span class="badge bg-secondary">2015</span>
-    </div>
-    <div class="text-muted mb-1">.NET Developer, product portal.</div>
-    <div class="text-secondary">Tools: MVC4, jQuery, Sql Server & SSIS 2012</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="d-flex justify-content-between align-items-center mb-1">
-      <strong>LoMagnet & RateAlert</strong>
-      <span class="badge bg-secondary">2013–14</span>
-    </div>
-    <div class="text-muted mb-1">Web Developer, real-time loan alerts.</div>
-    <div class="text-secondary">Tools: ASP.NET, AngularJS, Sql Server & SSIS</div>
-  </div>
-
-  <div class="project-item mb-1 p-3 rounded-2 shadow-sm border-start border-4" style="border-color: var(--accent);">
-    <div class="text-muted mb-1">Developed 2 Windows Apps – Time Clock & Shop Solution</div>
-  </div>
-</div>
-  </div>
-  
-</div>
-</div>
-</div>
-
-  </div>
-</div>
-
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-function switchTheme(theme) {
-    document.getElementById('theme-link').href = `theme-${theme}.css`;
-}
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-<script>
-function printDiv(divId) {
-    var content = $('#' + divId).clone();
-
-    var printWindow = window.open('', '', 'height=600,width=800');
-
-    printWindow.document.write('<html><head><title>Print</title>');
-
-    // Include all CSS links
-    $('link[rel="stylesheet"]').each(function() {
-        printWindow.document.write('<link rel="stylesheet" href="' + $(this).attr('href') + '">');
-    });
-
-    printWindow.document.write('<style>');
-    // Keep print colors and make thumbnail fixed
-    printWindow.document.write('@media print { ' +
-        'body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } ' +
-        'img.profile-thumbnail { width: 250px !important; height: 220px !important; object-fit: cover !important; display: block; margin: 0 auto; } ' +
-        '.theme-btns, .btn { display: none !important; } ' + // hide buttons
-        '.profile-card { page-break-inside: avoid !important; } ' +
-        '}');
-    printWindow.document.write('</style>');
-
-    printWindow.document.write('</head><body>');
-    printWindow.document.write(content.prop('outerHTML'));
-    printWindow.document.write('</body></html>');
-
-    printWindow.document.close();
-    printWindow.focus();
-    printWindow.print();
-    printWindow.close();
-}
-</script>
- 
-<script>
-  // Array of available theme names (without "theme-" prefix and ".css")
-  var themes = ["default", "dark", "light", "primary", "success", "danger","info","warning","secondary"];
-
-  // Function to switch theme
-  function switchThemeRandom() {
-      // Pick a random theme from the array
-      var randomTheme = themes[Math.floor(Math.random() * themes.length)];
-      // Update the theme link
-      $('#theme-link').attr('href', `theme-${randomTheme}.css`);
-      console.log("Switched to theme:", randomTheme);
-  }
-
-  // Example: switch theme every 5 seconds automatically
-  setInterval(switchThemeRandom, 5000);
- 
-</script>
-
- 
-
+<footer><div class="wrap">Ram Narayan Prasad, .NET Full-Stack Lead</div></footer>
 </body>
 </html>
