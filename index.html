@@ -102,14 +102,15 @@ try { if (localStorage.getItem("theme") === "light") document.documentElement.da
       </div>
     </div>
     <figure class="graph">
-      <svg viewBox="0 0 560 480" role="img" aria-label="Architecture diagram: React, Angular and SignalR connect to a .NET API, which connects to Azure, SQL Server and AI models.">
+      <svg viewBox="0 0 560 480" role="img" aria-label="Architecture diagram: React, Angular and SignalR connect to a .NET API, which connects to Azure, SQL Server and Python services that run AI models.">
         <g class="move">
           <path class="edge" data-link="react api" d="M90 108C90 190 140 236 212 236"/>
           <path class="edge" data-link="react signalr" d="M142 84L222 72"/>
           <path class="edge" data-link="signalr api" d="M280 96V204"/>
           <path class="edge" data-link="api azure" d="M348 232C420 232 474 190 474 122"/>
           <path class="edge" data-link="api sql" d="M348 248L410 264"/>
-          <path class="edge" data-link="api ai" d="M296 276C296 350 310 408 346 408"/>
+          <path class="edge" data-link="api python" d="M280 276V376"/>
+          <path class="edge" data-link="python ai" d="M336 400C420 400 466 408 466 374"/>
           <path class="edge" data-link="angular api" d="M104 378C104 300 150 256 212 252"/>
           <g class="pulses"></g>
           <g class="node" data-node="react"><rect x="38" y="60" width="104" height="48" rx="12"/><text x="90" y="85">React</text></g>
@@ -118,7 +119,8 @@ try { if (localStorage.getItem("theme") === "light") document.documentElement.da
           <g class="node core" data-node="api"><rect x="212" y="204" width="136" height="72" rx="16"/><text x="280" y="241">.NET API</text></g>
           <g class="node" data-node="sql"><rect x="410" y="240" width="134" height="48" rx="12"/><text x="477" y="265">SQL Server</text></g>
           <g class="node" data-node="angular"><rect x="42" y="378" width="124" height="48" rx="12"/><text x="104" y="403">Angular</text></g>
-          <g class="node" data-node="ai"><rect x="346" y="384" width="132" height="48" rx="12"/><text x="412" y="409">AI models</text></g>
+          <g class="node" data-node="python"><rect x="224" y="376" width="112" height="48" rx="12"/><text x="280" y="401">Python</text></g>
+          <g class="node" data-node="ai"><rect x="400" y="326" width="132" height="48" rx="12"/><text x="466" y="351">AI models</text></g>
         </g>
       </svg>
       <button class="icon-btn" type="button" aria-label="Pause diagram animation"><svg class="icon pause" aria-hidden="true"><use href="#pause"/></svg><svg class="icon play" aria-hidden="true"><use href="#play"/></svg></button>
